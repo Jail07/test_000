@@ -1,0 +1,5007 @@
+## Q000  
+What is a *computer network*?
+
+a) A single computer running multiple programs  
+b) A group of computers and devices connected to share data and resources  
+c) A backup copy of important files  
+d) A special type of database  
+
+--- answer: b
+
+## Q001  
+Which of the following is **NOT** a benefit of using computer networks?
+
+a) Resource sharing (printers, files, internet)  
+b) Easier communication between users  
+c) Centralized data management  
+d) Guaranteed zero security risks  
+
+--- answer: d
+
+## Q002  
+Which term best describes a network limited to a small geographic area such as a room, office, or building?
+
+a) WAN  
+b) LAN  
+c) MAN  
+d) PAN  
+
+--- answer: b
+
+## Q003  
+Which type of network typically spans a city or metropolitan area?
+
+a) LAN  
+b) PAN  
+c) MAN  
+d) SAN  
+
+--- answer: c
+
+## Q004  
+Which type of network connects devices over very large geographic distances, such as between countries?
+
+a) LAN  
+b) WAN  
+c) PAN  
+d) CAN  
+
+--- answer: b
+
+## Q005  
+Which term refers to a very small personal network, such as the connection between a smartphone and a wireless headset?
+
+a) LAN  
+b) MAN  
+c) WAN  
+d) PAN  
+
+--- answer: d
+
+## Q006  
+Which device is primarily responsible for forwarding packets between different networks based on IP addresses?
+
+a) Switch  
+b) Hub  
+c) Router  
+d) Repeater  
+
+--- answer: c
+
+## Q007  
+Which device operates mainly within a local network and forwards frames based on MAC addresses?
+
+a) Router  
+b) Switch  
+c) Modem  
+d) Firewall  
+
+--- answer: b
+
+## Q008  
+Which device simply repeats and amplifies signals without understanding MAC or IP addresses?
+
+a) Router  
+b) Switch  
+c) Hub  
+d) Access point  
+
+--- answer: c
+
+## Q009  
+Which component is installed inside a computer to provide a physical connection to a network?
+
+a) GPU  
+b) NIC (Network Interface Card)  
+c) PSU  
+d) SSD  
+
+--- answer: b
+
+## Q010  
+What is the main function of a *modem* in a home network?
+
+a) Store web pages locally  
+b) Convert digital signals to analog and vice versa for ISP connection  
+c) Assign IP addresses inside the LAN  
+d) Filter traffic based on firewall rules  
+
+--- answer: b
+
+## Q011  
+What is *bandwidth* in networking?
+
+a) The delay between sending and receiving data  
+b) The variation of delay over time  
+c) The maximum data transfer capacity of a link per second  
+d) The number of users connected to a network  
+
+--- answer: c
+
+## Q012  
+What is *latency* in a network?
+
+a) The total amount of data transferred in a day  
+b) The time it takes for a packet to travel from source to destination  
+c) The maximum capacity of a link  
+d) The number of open connections  
+
+--- answer: b
+
+## Q013  
+What does *jitter* describe in a network?
+
+a) Total data lost during transmission  
+b) Variation in latency over time  
+c) Number of devices connected  
+d) Strength of the Wi-Fi signal  
+
+--- answer: b
+
+## Q014  
+Which term describes the **actual** amount of data successfully transferred over a network in a given time?
+
+a) Bandwidth  
+b) Throughput  
+c) Latency  
+d) Jitter  
+
+--- answer: b
+
+## Q015  
+Which statement best describes the difference between *bandwidth* and *throughput*?
+
+a) Bandwidth is always lower than throughput  
+b) Throughput is always equal to bandwidth  
+c) Bandwidth is theoretical capacity; throughput is what you actually get  
+d) Throughput is theoretical capacity; bandwidth is what you actually get  
+
+--- answer: c
+
+## Q016  
+In networking, what is a *packet*?
+
+a) A physical cable used to connect devices  
+b) A formatted unit of data carried by a network  
+c) A special security device  
+d) A backup archive of files  
+
+--- answer: b
+
+## Q017  
+Which term usually describes a unit of data at the **data link** level in many textbooks?
+
+a) Process  
+b) Segment  
+c) Frame  
+d) Script  
+
+--- answer: c
+
+## Q018  
+Which term usually describes a unit of data at the **transport** level in many textbooks?
+
+a) Segment  
+b) Frame  
+c) Bit  
+d) Topology  
+
+--- answer: a
+
+## Q019  
+Which term describes the physical layout of cables, devices, and links in a network?
+
+a) Protocol  
+b) Topology  
+c) Bandwidth  
+d) Latency  
+
+--- answer: b
+
+## Q020  
+Which topology connects all devices to a central device, such as a switch?
+
+a) Ring  
+b) Mesh  
+c) Star  
+d) Bus  
+
+--- answer: c
+
+## Q021  
+In which topology is each device connected to exactly two other devices, forming a closed loop?
+
+a) Star  
+b) Ring  
+c) Bus  
+d) Tree  
+
+--- answer: b
+
+## Q022  
+Which topology uses a single main cable to which all devices are attached?
+
+a) Bus  
+b) Star  
+c) Mesh  
+d) Hybrid  
+
+--- answer: a
+
+## Q023  
+Which statement best describes a *client–server* network?
+
+a) All devices have equal roles and share resources without any central control  
+b) One or more servers provide services, and clients request and use those services  
+c) Only wireless devices can communicate  
+d) Devices can only communicate if they are directly cabled together  
+
+--- answer: b
+
+## Q024  
+Which statement best describes a *peer-to-peer* (P2P) network?
+
+a) All communication must go through a central server  
+b) Each device can act as both client and server with equal roles  
+c) Only one device can share resources  
+d) Only routers are used to connect devices  
+
+--- answer: b
+
+## Q025  
+Which of the following is an example of a *network resource* that can be shared?
+
+a) CPU registers  
+b) Printer  
+c) Mouse  
+d) Monitor brightness  
+
+--- answer: b
+
+## Q026  
+Which term refers to a private network inside an organization that uses internet technologies but is not accessible to the general public?
+
+a) Internet  
+b) Extranet  
+c) Intranet  
+d) MAN  
+
+--- answer: c
+
+## Q027  
+Which term refers to a network that provides controlled access to outsiders (such as partners or customers) to certain internal resources?
+
+a) Internet  
+b) Extranet  
+c) Intranet  
+d) PAN  
+
+--- answer: b
+
+## Q028  
+Which unit is most commonly used to express network bandwidth?
+
+a) Bytes per hour  
+b) Bits per second (bps)  
+c) Megabytes per file  
+d) Packets per user  
+
+--- answer: b
+
+## Q029  
+A communication channel where data can only flow in one direction is called:
+
+a) Half-duplex  
+b) Full-duplex  
+c) Simplex  
+d) Multi-duplex  
+
+--- answer: c
+
+## Q030  
+In which communication mode can data flow in **both directions, but not at the same time**?
+
+a) Simplex  
+b) Half-duplex  
+c) Full-duplex  
+d) Broadcast  
+
+--- answer: b
+
+## Q031  
+In which communication mode can data flow in **both directions at the same time**?
+
+a) Simplex  
+b) Half-duplex  
+c) Full-duplex  
+d) Singleplex  
+
+--- answer: c
+
+## Q032  
+What is the main purpose of a *network protocol*?
+
+a) To store user data on a remote server  
+b) To define rules and formats for communication between devices  
+c) To physically connect cables to network devices  
+d) To increase the size of hard drives  
+
+--- answer: b
+
+## Q033  
+Which of the following is **NOT** a typical network protocol?
+
+a) HTTP  
+b) TCP  
+c) IP  
+d) NTFS  
+
+--- answer: d
+
+## Q034  
+Which of the following best describes *QoS (Quality of Service)* in networking?
+
+a) A backup mechanism for databases  
+b) A method to prioritize certain types of traffic over others  
+c) A way to compress files before transmission  
+d) A tool for converting analog signals to digital  
+
+--- answer: b
+
+## Q035  
+Which two factors most directly affect perceived *network performance* for users?
+
+a) Monitor size and CPU speed  
+b) Latency and throughput  
+c) Keyboard layout and mouse DPI  
+d) Number of USB ports and GPU type  
+
+--- answer: b
+
+## Q036  
+What is the purpose of using *network standards* (such as IEEE 802.3, IEEE 802.11)?
+
+a) To make sure every vendor uses a different approach  
+b) To ensure compatibility and interoperability between devices from different vendors  
+c) To limit the speed of networks  
+d) To prevent networks from expanding  
+
+--- answer: b
+
+## Q037  
+When a device sends data to **one specific destination** using a unique address, this type of communication is called:
+
+a) Broadcast  
+b) Multicast  
+c) Unicast  
+d) Anycast  
+
+--- answer: c
+
+## Q038  
+When a device sends data to **all devices** in a network segment, this is called:
+
+a) Unicast  
+b) Broadcast  
+c) Multicast  
+d) Dualcast  
+
+--- answer: b
+
+## Q039  
+When a device sends data to a **group of interested receivers**, this type of communication is called:
+
+a) Unicast  
+b) Broadcast  
+c) Multicast  
+d) Anycast  
+
+--- answer: c
+
+## Q040  
+Which device typically acts as the *default gateway* for hosts in a small LAN?
+
+a) Switch  
+b) Hub  
+c) Router or home router  
+d) Access point (in standalone mode without routing)  
+
+--- answer: c
+
+## Q041  
+What is the role of the *default gateway* in a network?
+
+a) To store user passwords  
+b) To provide backup storage for files  
+c) To allow devices to send traffic to other networks  
+d) To control screen brightness on all computers  
+
+--- answer: c
+
+## Q042  
+In a basic home network, which device usually provides **both** routing and Wi-Fi access?
+
+a) Core switch  
+b) Managed firewall  
+c) Home wireless router  
+d) UPS  
+
+--- answer: c
+
+## Q043  
+Which statement about a *switch* and a *hub* is correct?
+
+a) Both operate exactly the same way  
+b) A hub forwards every frame to all ports; a switch forwards frames only to the correct port  
+c) A switch always reduces bandwidth; a hub always increases it  
+d) Only hubs can connect to routers  
+
+--- answer: b
+
+## Q044  
+What happens in a *collision* on a shared Ethernet medium (such as an old hub-based network)?
+
+a) Two or more devices transmit at the same time, and their signals interfere  
+b) The switch automatically doubles the bandwidth  
+c) The router shuts down the network  
+d) Only wireless devices are affected  
+
+--- answer: a
+
+## Q045  
+Which statement about modern switched Ethernet networks is true?
+
+a) Collisions are very common  
+b) Collisions are rare because each switch port is its own collision domain  
+c) All devices share the same collision domain by default  
+d) Collisions only happen on Wi-Fi  
+
+--- answer: b
+
+## Q046  
+Which of the following would MOST likely reduce network latency for users?
+
+a) Increasing monitor refresh rate  
+b) Using shorter network paths and better network equipment  
+c) Lowering speaker volume  
+d) Decreasing RAM size  
+
+--- answer: b
+
+## Q047  
+Which of the following is an example of *network convergence*?
+
+a) A network that only carries emails  
+b) A network that carries voice, video, and data over the same infrastructure  
+c) A network that uses only wireless links  
+d) A network that never connects to the internet  
+
+--- answer: b
+
+## Q048  
+Which of the following best describes the *Internet*?
+
+a) A single network owned by one company  
+b) A collection of private LANs inside one building  
+c) A global collection of interconnected networks using TCP/IP  
+d) A type of Wi-Fi standard  
+
+--- answer: c
+
+## Q049  
+Which of the following best describes an *ISP* (Internet Service Provider)?
+
+a) A device that connects your PC to a router  
+b) A person who installs Ethernet cables  
+c) A company that provides access to the internet and related services  
+d) A type of network cable  
+
+--- answer: c
+
+## Q050  
+Which OSI layer is responsible for providing services directly to user applications?
+
+a) Transport layer  
+b) Network layer  
+c) Application layer  
+d) Data link layer  
+
+--- answer: c
+
+## Q051  
+How many layers are in the OSI model?
+
+a) 4  
+b) 5  
+c) 6  
+d) 7  
+
+--- answer: d
+
+## Q052  
+Which OSI layer is responsible for reliable or unreliable delivery, segmentation, and flow control?
+
+a) Network  
+b) Transport  
+c) Session  
+d) Data link  
+
+--- answer: b
+
+## Q053  
+Which OSI layer determines the path that data takes across a network?
+
+a) Transport  
+b) Network  
+c) Data link  
+d) Physical  
+
+--- answer: b
+
+## Q054  
+Which OSI layer handles MAC addresses and framing?
+
+a) Data link  
+b) Network  
+c) Transport  
+d) Application  
+
+--- answer: a
+
+## Q055  
+Which OSI layer is responsible for converting bits into electrical or optical signals?
+
+a) Physical  
+b) Network  
+c) Transport  
+d) Session  
+
+--- answer: a
+
+## Q056  
+Which OSI layer is responsible for establishing, managing, and terminating communication sessions?
+
+a) Physical  
+b) Session  
+c) Presentation  
+d) Data link  
+
+--- answer: b
+
+## Q057  
+Which OSI layer handles data encryption, compression, and formatting?
+
+a) Session  
+b) Presentation  
+c) Data link  
+d) Network  
+
+--- answer: b
+
+## Q058  
+Which OSI layer uses IP addresses to route packets?
+
+a) Data link  
+b) Network  
+c) Session  
+d) Presentation  
+
+--- answer: b
+
+## Q059  
+Which OSI layer uses port numbers to identify applications?
+
+a) Network  
+b) Transport  
+c) Session  
+d) Presentation  
+
+--- answer: b
+
+## Q060  
+Which of the following is a protocol that belongs to the **Application layer**?
+
+a) TCP  
+b) IP  
+c) HTTP  
+d) Ethernet  
+
+--- answer: c
+
+## Q061  
+Which OSI layer is responsible for error detection and correction at the frame level?
+
+a) Physical  
+b) Data link  
+c) Network  
+d) Transport  
+
+--- answer: b
+
+## Q062  
+Which OSI layer is responsible for converting frames into bits for transmission?
+
+a) Transport  
+b) Physical  
+c) Application  
+d) Session  
+
+--- answer: b
+
+## Q063  
+Which TCP/IP layer corresponds to the OSI **Application, Presentation, and Session** layers?
+
+a) Transport  
+b) Internet  
+c) Network Access  
+d) Application  
+
+--- answer: d
+
+## Q064  
+Which TCP/IP layer is responsible for moving packets from one network to another?
+
+a) Application  
+b) Internet  
+c) Transport  
+d) Physical  
+
+--- answer: b
+
+## Q065  
+Which TCP/IP layer corresponds to the OSI **Data Link** and **Physical** layers?
+
+a) Network Access  
+b) Internet  
+c) Transport  
+d) Application  
+
+--- answer: a
+
+## Q066  
+Which protocol belongs to the TCP/IP **Transport layer**?
+
+a) HTTP  
+b) TCP  
+c) DNS  
+d) DHCP  
+
+--- answer: b
+
+## Q067  
+Which protocol belongs to the TCP/IP **Internet layer**?
+
+a) FTP  
+b) IP  
+c) SMTP  
+d) TLS  
+
+--- answer: b
+
+## Q068  
+Which of the following is a valid OSI layer sequence (top → bottom)?
+
+a) Application → Session → Presentation → Transport  
+b) Presentation → Data link → Physical → Network  
+c) Application → Transport → Network → Session  
+d) Data link → Transport → Network → Physical  
+
+--- answer: a
+
+## Q069  
+Which of the following correctly identifies OSI layer 4?
+
+a) Network  
+b) Data link  
+c) Transport  
+d) Session  
+
+--- answer: c
+
+## Q070  
+Which OSI layer adds logical addressing to packets?
+
+a) Physical  
+b) Transport  
+c) Network  
+d) Data link  
+
+--- answer: c
+
+## Q071  
+What is the PDU (Protocol Data Unit) at the **Application layer**?
+
+a) Bit  
+b) Frame  
+c) Packet  
+d) Data  
+
+--- answer: d
+
+## Q072  
+What is the PDU at the **Network layer**?
+
+a) Data  
+b) Segment  
+c) Packet  
+d) Frame  
+
+--- answer: c
+
+## Q073  
+What is the PDU at the **Transport layer**?
+
+a) Segment  
+b) Bit  
+c) Frame  
+d) Data  
+
+--- answer: a
+
+## Q074  
+What is the PDU at the **Data Link layer**?
+
+a) Segment  
+b) Packet  
+c) Frame  
+d) Data  
+
+--- answer: c
+
+## Q075  
+During encapsulation, which order of headers is correct? (top → bottom)
+
+a) Link → Network → Transport → Application  
+b) Application → Transport → Network → Link  
+c) Network → Application → Link → Transport  
+d) Transport → Application → Link → Network  
+
+--- answer: b
+
+## Q076  
+During decapsulation, which layer processes the packet **after** the Network layer?
+
+a) Application  
+b) Link  
+c) Transport  
+d) Session  
+
+--- answer: c
+
+## Q077  
+Which layer is responsible for determining **best path selection**?
+
+a) Transport  
+b) Data link  
+c) Network  
+d) Session  
+
+--- answer: c
+
+## Q078  
+Which protocol is used at the Application layer for domain name resolution?
+
+a) DHCP  
+b) DNS  
+c) ICMP  
+d) TCP  
+
+--- answer: b
+
+## Q079  
+Which protocol is **connection-oriented**?
+
+a) UDP  
+b) TCP  
+c) ICMP  
+d) ARP  
+
+--- answer: b
+
+## Q080  
+Which protocol is **connectionless** and often used for real-time applications?
+
+a) TCP  
+b) UDP  
+c) HTTP  
+d) SMTP  
+
+--- answer: b
+
+## Q081  
+Which protocol is used to assign IP addresses automatically?
+
+a) DNS  
+b) DHCP  
+c) HTTP  
+d) FTP  
+
+--- answer: b
+
+## Q082  
+Which protocol is responsible for sending error messages and operational information?
+
+a) DHCP  
+b) ICMP  
+c) FTP  
+d) ARP  
+
+--- answer: b
+
+## Q083  
+Which protocol translates IP addresses to MAC addresses?
+
+a) ICMP  
+b) DNS  
+c) ARP  
+d) FTP  
+
+--- answer: c
+
+## Q084  
+Which Application layer protocol is used to transfer email between servers?
+
+a) SMTP  
+b) IMAP  
+c) POP3  
+d) SNMP  
+
+--- answer: a
+
+## Q085  
+Which protocol allows users to read email from a remote server while keeping messages stored on the server?
+
+a) SMTP  
+b) POP3  
+c) IMAP  
+d) FTP  
+
+--- answer: c
+
+## Q086  
+Which protocol retrieves email by downloading it to the local device?
+
+a) POP3  
+b) IMAP  
+c) SMTP  
+d) TFTP  
+
+--- answer: a
+
+## Q087  
+HTTP typically uses which TCP port?
+
+a) 21  
+b) 25  
+c) 80  
+d) 110  
+
+--- answer: c
+
+## Q088  
+HTTPS typically uses which port?
+
+a) 22  
+b) 443  
+c) 25  
+d) 53  
+
+--- answer: b
+
+## Q089  
+DNS typically uses which port by default?
+
+a) 110  
+b) 21  
+c) 53  
+d) 143  
+
+--- answer: c
+
+## Q090  
+Which protocol is commonly used for secure remote login?
+
+a) Telnet  
+b) SSH  
+c) FTP  
+d) SMTP  
+
+--- answer: b
+
+## Q091  
+Which protocol is used for transferring files with encryption?
+
+a) FTP  
+b) TFTP  
+c) SFTP  
+d) Telnet  
+
+--- answer: c
+
+## Q092  
+Which application layer protocol uses UDP for fast, lightweight transfers?
+
+a) FTP  
+b) TFTP  
+c) HTTP  
+d) IMAP  
+
+--- answer: b
+
+## Q093  
+Which protocol is used to synchronize clocks across network devices?
+
+a) SMTP  
+b) DNS  
+c) NTP  
+d) POP3  
+
+--- answer: c
+
+## Q094  
+Which protocol is commonly used for network device monitoring?
+
+a) SMTP  
+b) SNMP  
+c) FTP  
+d) DHCP  
+
+--- answer: b
+
+## Q095  
+Which of the following is a valid HTTP method?
+
+a) SEND  
+b) GET  
+c) EXECUTE  
+d) READ  
+
+--- answer: b
+
+## Q096  
+Which HTTP response code means “OK”?
+
+a) 200  
+b) 301  
+c) 404  
+d) 500  
+
+--- answer: a
+
+## Q097  
+Which HTTP response code indicates a missing resource?
+
+a) 200  
+b) 301  
+c) 404  
+d) 403  
+
+--- answer: c
+
+## Q098  
+Which SMTP command initiates the sending of email content?
+
+a) HELO  
+b) MAIL FROM  
+c) RCPT TO  
+d) DATA  
+
+--- answer: d
+
+## Q099  
+What is the role of DHCP in a network?
+
+a) Resolve domain names  
+b) Encrypt traffic  
+c) Automatically assign IP configuration to devices  
+d) Determine routing paths  
+
+--- answer: c
+
+## Q100  
+Which transport layer protocol provides **reliable** data delivery?
+
+a) UDP  
+b) ICMP  
+c) TCP  
+d) ARP  
+
+--- answer: c
+
+## Q101  
+What is the main purpose of the TCP **3-way handshake**?
+
+a) To encrypt the connection  
+b) To establish a reliable connection before data transfer  
+c) To assign IP addresses  
+d) To resolve domain names  
+
+--- answer: b
+
+## Q102  
+Which is the correct order of the TCP 3-way handshake?
+
+a) ACK → SYN → SYN-ACK  
+b) SYN → SYN-ACK → ACK  
+c) SYN-ACK → SYN → ACK  
+d) ACK → SYN-ACK → SYN  
+
+--- answer: b
+
+## Q103  
+Which TCP flag is used to initiate a connection?
+
+a) FIN  
+b) ACK  
+c) SYN  
+d) RST  
+
+--- answer: c
+
+## Q104  
+Which TCP flag is used to close a connection?
+
+a) SYN  
+b) PSH  
+c) FIN  
+d) URG  
+
+--- answer: c
+
+## Q105  
+Which TCP feature ensures lost segments are resent?
+
+a) Encapsulation  
+b) Retransmission  
+c) ARP  
+d) Fragmentation  
+
+--- answer: b
+
+## Q106  
+Which transport layer protocol does **not** guarantee delivery?
+
+a) TCP  
+b) UDP  
+c) HTTP  
+d) ICMP  
+
+--- answer: b
+
+## Q107  
+Which protocol is best suited for real-time communication such as VoIP?
+
+a) TCP  
+b) UDP  
+c) SMTP  
+d) FTP  
+
+--- answer: b
+
+## Q108  
+Which protocol uses port **22**?
+
+a) FTP  
+b) SSH  
+c) SMTP  
+d) POP3  
+
+--- answer: b
+
+## Q109  
+Which protocol uses ports **20 and 21**?
+
+a) HTTPS  
+b) DNS  
+c) FTP  
+d) IMAP  
+
+--- answer: c
+
+## Q110  
+Which protocol uses port **25**?
+
+a) SMTP  
+b) POP3  
+c) DNS  
+d) HTTP  
+
+--- answer: a
+
+## Q111  
+Which protocol uses port **143**?
+
+a) POP3  
+b) IMAP  
+c) SMTP  
+d) SSH  
+
+--- answer: b
+
+## Q112  
+Which protocol uses port **110**?
+
+a) POP3  
+b) IMAP  
+c) FTP  
+d) NTP  
+
+--- answer: a
+
+## Q113  
+What is the main purpose of UDP?
+
+a) Reliable communication  
+b) Connectionless communication with low overhead  
+c) Encrypting data  
+d) Assigning IP addresses  
+
+--- answer: b
+
+## Q114  
+Which statement about TCP is correct?
+
+a) It is faster than UDP because it has no overhead  
+b) It ensures ordered delivery of data  
+c) It does not use sequence numbers  
+d) It does not use acknowledgments  
+
+--- answer: b
+
+## Q115  
+Which statement about UDP is correct?
+
+a) It guarantees delivery  
+b) It is connection-oriented  
+c) It has lower overhead than TCP  
+d) It uses a three-way handshake  
+
+--- answer: c
+
+## Q116  
+Which protocol is responsible for sending **error messages** such as “Destination unreachable”?
+
+a) ARP  
+b) ICMP  
+c) DHCP  
+d) POP3  
+
+--- answer: b
+
+## Q117  
+Which protocol is commonly used for **ping**?
+
+a) TCP  
+b) UDP  
+c) ICMP  
+d) FTP  
+
+--- answer: c
+
+## Q118  
+Which field in TCP ensures data is reassembled in the correct order?
+
+a) MAC address  
+b) Sequence number  
+c) Domain name  
+d) TTL  
+
+--- answer: b
+
+## Q119  
+What does the TCP **ACK** flag indicate?
+
+a) A request to start encryption  
+b) Acknowledgment that data was received  
+c) A request to restart the connection  
+d) A port number assignment  
+
+--- answer: b
+
+## Q120  
+Which protocol dynamically assigns IP addresses to clients?
+
+a) HTTP  
+b) DHCP  
+c) SNMP  
+d) ICMP  
+
+--- answer: b
+
+## Q121  
+What does DHCP stand for?
+
+a) Dynamic Host Control Protocol  
+b) Direct Host Configuration Package  
+c) Dynamic Host Configuration Protocol  
+d) Distributed Hardware Control Process  
+
+--- answer: c
+
+## Q122  
+Which is the correct sequence for the DHCP DORA process?
+
+a) Discover → Offer → Request → Acknowledge  
+b) Offer → Discover → Request → Acknowledge  
+c) Request → Discover → Offer → Acknowledge  
+d) Discover → Request → Offer → Acknowledge  
+
+--- answer: a
+
+## Q123  
+DNS primarily uses which transport protocol for typical queries?
+
+a) TCP  
+b) UDP  
+c) HTTP  
+d) ICMP  
+
+--- answer: b
+
+## Q124  
+DNS switches to which protocol for large zone transfers?
+
+a) UDP  
+b) TCP  
+c) ARP  
+d) ICMP  
+
+--- answer: b
+
+## Q125  
+Which DNS record maps a hostname to an IPv4 address?
+
+a) MX  
+b) CNAME  
+c) A  
+d) AAAA  
+
+--- answer: c
+
+## Q126  
+Which DNS record type maps a hostname to an IPv6 address?
+
+a) CNAME  
+b) A  
+c) MX  
+d) AAAA  
+
+--- answer: d
+
+## Q127  
+Which DNS record indicates the mail server for a domain?
+
+a) A  
+b) MX  
+c) PTR  
+d) TXT  
+
+--- answer: b
+
+## Q128  
+Which DNS record is used for reverse DNS lookup?
+
+a) CNAME  
+b) PTR  
+c) MX  
+d) AAAA  
+
+--- answer: b
+
+## Q129  
+Which DNS record is used to store arbitrary text, often for verification or SPF?
+
+a) PTR  
+b) MX  
+c) TXT  
+d) NS  
+
+--- answer: c
+
+## Q130  
+Which protocol transfers email **between mail servers**?
+
+a) IMAP  
+b) POP3  
+c) SMTP  
+d) SNMP  
+
+--- answer: c
+
+## Q131  
+Which protocol is used to retrieve emails **while keeping them on the server**?
+
+a) POP3  
+b) IMAP  
+c) SMTP  
+d) FTP  
+
+--- answer: b
+
+## Q132  
+Which protocol is used to **download** emails and usually removes them from the server?
+
+a) IMAP  
+b) SMTP  
+c) POP3  
+d) DNS  
+
+--- answer: c
+
+## Q133  
+Which statement about HTTP is correct?
+
+a) It encrypts data by default  
+b) It is a stateless protocol  
+c) It uses port 23  
+d) It is connectionless  
+
+--- answer: b
+
+## Q134  
+Which protocol encrypts HTTP traffic?
+
+a) FTP  
+b) HTTPS  
+c) SNMP  
+d) Telnet  
+
+--- answer: b
+
+## Q135  
+Which protocol is used for file transfers **without encryption**?
+
+a) SFTP  
+b) SSH  
+c) FTP  
+d) HTTPS  
+
+--- answer: c
+
+## Q136  
+Which protocol provides secure remote terminal access?
+
+a) Telnet  
+b) SSH  
+c) FTP  
+d) IMAP  
+
+--- answer: b
+
+## Q137  
+Which protocol provides remote terminal access **without encryption**?
+
+a) SSH  
+b) HTTPS  
+c) Telnet  
+d) SFTP  
+
+--- answer: c
+
+## Q138  
+Which application layer protocol runs on port **23**?
+
+a) Telnet  
+b) SSH  
+c) DNS  
+d) SMTP  
+
+--- answer: a
+
+## Q139  
+Which protocol uses port **161** for network device monitoring?
+
+a) SMTP  
+b) SNMP  
+c) DHCP  
+d) SSH  
+
+--- answer: b
+
+## Q140  
+Which protocol uses port **123**?
+
+a) NTP  
+b) DNS  
+c) FTP  
+d) IMAP  
+
+--- answer: a
+
+## Q141  
+Which HTTP status code indicates “Not Found”?
+
+a) 200  
+b) 403  
+c) 404  
+d) 500  
+
+--- answer: c
+
+## Q142  
+Which HTTP status code indicates “Server Error”?
+
+a) 301  
+b) 404  
+c) 403  
+d) 500  
+
+--- answer: d
+
+## Q143  
+Which HTTP status code indicates “Moved Permanently”?
+
+a) 200  
+b) 301  
+c) 404  
+d) 401  
+
+--- answer: b
+
+## Q144  
+Which HTTP method is used to request data from a server?
+
+a) PUSH  
+b) GET  
+c) SEND  
+d) RETRIEVE  
+
+--- answer: b
+
+## Q145  
+Which HTTP method is used to submit data to a server?
+
+a) POST  
+b) GET  
+c) PUSH  
+d) UPDATE  
+
+--- answer: a
+
+## Q146  
+Which HTTP method is used to update an existing resource?
+
+a) GET  
+b) POST  
+c) PUT  
+d) HEAD  
+
+--- answer: c
+
+## Q147  
+Which HTTP method checks if a resource exists **without** downloading it?
+
+a) GET  
+b) HEAD  
+c) POST  
+d) PUT  
+
+--- answer: b
+
+## Q148  
+Which HTTP method is typically used to delete a resource on a server?
+
+a) REMOVE  
+b) DELETE  
+c) DESTROY  
+d) ERASE  
+
+--- answer: b
+
+## Q149  
+Which protocol is commonly used for lightweight, fast file transfers and runs over UDP?
+
+a) FTP  
+b) SFTP  
+c) TFTP  
+d) SCP  
+
+--- answer: c
+
+## Q150  
+Which part of an IPv4 address identifies the specific device on a network?
+
+a) Network portion  
+b) Subnet portion  
+c) Host portion  
+d) Router portion  
+
+--- answer: c
+
+## Q151  
+How many bits are in an IPv4 address?
+
+a) 16  
+b) 32  
+c) 48  
+d) 64  
+
+--- answer: b
+
+## Q152  
+Which IPv4 address class historically supported the **largest number of hosts**?
+
+a) Class A  
+b) Class B  
+c) Class C  
+d) Class D  
+
+--- answer: a
+
+## Q153  
+Which IPv4 class is used for multicast traffic?
+
+a) Class A  
+b) Class C  
+c) Class D  
+d) Class E  
+
+--- answer: c
+
+## Q154  
+What is the default subnet mask for a Class C address?
+
+a) 255.0.0.0  
+b) 255.255.0.0  
+c) 255.255.255.0  
+d) 255.255.255.128  
+
+--- answer: c
+
+## Q155  
+Which IP address range is used for loopback testing?
+
+a) 169.254.x.x  
+b) 192.168.x.x  
+c) 10.x.x.x  
+d) 127.x.x.x  
+
+--- answer: d
+
+## Q156  
+Which IP range is used for link-local addresses (APIPA)?
+
+a) 10.0.0.0/8  
+b) 169.254.0.0/16  
+c) 172.16.0.0/12  
+d) 192.168.0.0/16  
+
+--- answer: b
+
+## Q157  
+Which IPv4 range is private?
+
+a) 8.8.8.8  
+b) 172.20.5.10  
+c) 203.0.113.5  
+d) 150.100.45.2  
+
+--- answer: b
+
+## Q158  
+Which of the following is **NOT** a private range?
+
+a) 10.0.0.0/8  
+b) 172.16.0.0/12  
+c) 192.168.0.0/16  
+d) 11.0.0.0/8  
+
+--- answer: d
+
+## Q159  
+Which of the following is a valid IPv4 address?
+
+a) 256.10.5.1  
+b) 192.168.0.256  
+c) 172.16.0.1  
+d) 300.1.1.1  
+
+--- answer: c
+
+## Q160  
+How many usable hosts are available in a **/24** network?
+
+a) 254  
+b) 255  
+c) 256  
+d) 128  
+
+--- answer: a
+
+## Q161  
+How many bits are borrowed in a **/26** subnet mask?
+
+a) 2  
+b) 4  
+c) 6  
+d) 8  
+
+--- answer: a  
+(From /24 to /26 = borrowed 2 bits)
+
+## Q162  
+What is the subnet mask for **/26**?
+
+a) 255.255.255.0  
+b) 255.255.255.128  
+c) 255.255.255.192  
+d) 255.255.255.224  
+
+--- answer: c
+
+## Q163  
+What is the broadcast address of the network **192.168.1.0/24**?
+
+a) 192.168.1.0  
+b) 192.168.1.255  
+c) 192.168.1.1  
+d) 192.168.1.254  
+
+--- answer: b
+
+## Q164  
+What is the network address of **10.20.5.25/16**?
+
+a) 10.0.0.0  
+b) 10.20.0.0  
+c) 10.20.5.0  
+d) 10.20.255.0  
+
+--- answer: b
+
+## Q165  
+Which subnet mask provides **512 hosts**?
+
+a) /24  
+b) /23  
+c) /22  
+d) /25  
+
+--- answer: c  
+(/22 = 1024 addresses → 1022 usable)
+
+## Q166  
+What is the first usable host in the network **192.168.10.0/24**?
+
+a) 192.168.10.0  
+b) 192.168.10.1  
+c) 192.168.10.2  
+d) 192.168.10.255  
+
+--- answer: b
+
+## Q167  
+What is the last usable host in the network **172.16.5.0/24**?
+
+a) 172.16.5.254  
+b) 172.16.5.255  
+c) 172.16.5.1  
+d) 172.16.5.0  
+
+--- answer: a
+
+## Q168  
+Which prefix length corresponds to mask **255.255.255.248**?
+
+a) /27  
+b) /28  
+c) /29  
+d) /30  
+
+--- answer: c  
+(248 = 11111000 → /29)
+
+## Q169  
+How many subnets are created when borrowing **3 bits** from a /24?
+
+a) 4  
+b) 6  
+c) 8  
+d) 16  
+
+--- answer: c  
+(2³ = 8 subnets)
+
+## Q170  
+Which address is a valid host address in **192.168.100.64/26**?
+
+a) 192.168.100.64  
+b) 192.168.100.65  
+c) 192.168.100.127  
+d) 192.168.100.128  
+
+--- answer: b
+
+## Q171  
+Which IPv4 address is **reserved for documentation**?
+
+a) 192.168.10.10  
+b) 203.0.113.5  
+c) 172.31.0.1  
+d) 198.51.100.20  
+
+--- answer: b  
+(203.0.113.0/24 is TEST-NET-3)
+
+## Q172  
+Which IPv4 address is the **limited broadcast** address?
+
+a) 255.255.255.255  
+b) 0.0.0.0  
+c) 127.0.0.1  
+d) 169.254.1.1  
+
+--- answer: a
+
+## Q173  
+Which address refers to “this device” in IPv4?
+
+a) 255.255.255.255  
+b) 0.0.0.0  
+c) 127.0.0.1  
+d) 10.0.0.1  
+
+--- answer: b
+
+## Q174  
+Which IPv4 address belongs to **APIPA**?
+
+a) 172.20.0.5  
+b) 192.168.1.1  
+c) 169.254.5.10  
+d) 100.64.0.1  
+
+--- answer: c
+
+## Q175  
+Which IP type allows multiple devices to share one public IP using NAT?
+
+a) Public IP  
+b) Private IP  
+c) Loopback IP  
+d) Multicast IP  
+
+--- answer: b
+
+## Q176  
+Which IPv6 address type begins with **fe80::**?
+
+a) Global unicast  
+b) Link-local  
+c) Loopback  
+d) Multicast  
+
+--- answer: b
+
+## Q177  
+What is the IPv6 loopback address?
+
+a) ::  
+b) ::1  
+c) fe80::1  
+d) ff00::1  
+
+--- answer: b
+
+## Q178  
+Which IPv6 prefix represents global unicast addresses?
+
+a) fe80::/10  
+b) ff00::/8  
+c) 2000::/3  
+d) ::1/128  
+
+--- answer: c
+
+## Q179  
+Which IPv6 address type begins with **ff00::**?
+
+a) Anycast  
+b) Multicast  
+c) Link-local  
+d) Documentation  
+
+--- answer: b
+
+## Q180  
+Which protocol is used by IPv6 to resolve MAC addresses (replacing ARP)?
+
+a) DHCPv6  
+b) NDP  
+c) ICMPv6  
+d) SLAAC  
+
+--- answer: b
+
+## Q181  
+Which routing protocol is distance-vector?
+
+a) OSPF  
+b) RIP  
+c) IS-IS  
+d) BGP  
+
+--- answer: b
+
+## Q182  
+Which routing protocol is link-state?
+
+a) RIP  
+b) EIGRP  
+c) OSPF  
+d) BGP  
+
+--- answer: c
+
+## Q183  
+Which routing protocol uses autonomous system numbers (ASNs)?
+
+a) OSPF  
+b) RIP  
+c) BGP  
+d) IS-IS  
+
+--- answer: c
+
+## Q184  
+Which routing algorithm chooses paths based on **bandwidth and delay**?
+
+a) RIP  
+b) EIGRP  
+c) OSPF  
+d) BGP  
+
+--- answer: b
+
+## Q185  
+RIP uses what metric to determine best path?
+
+a) Bandwidth  
+b) Delay  
+c) Hop count  
+d) Reliability  
+
+--- answer: c
+
+## Q186  
+Which command-line tool shows the path packets take to a destination?
+
+a) ipconfig  
+b) ping  
+c) traceroute / tracert  
+d) arp  
+
+--- answer: c
+
+## Q187  
+Which protocol is used to send router error messages like “TTL expired”?
+
+a) ARP  
+b) DNS  
+c) ICMP  
+d) TCP  
+
+--- answer: c
+
+## Q188  
+What does TTL stand for?
+
+a) Transmission Time Limit  
+b) Time To Live  
+c) Total Transfer Length  
+d) Time Transfer Logic  
+
+--- answer: b
+
+## Q189  
+What happens when a packet’s TTL reaches zero?
+
+a) It is forwarded anyway  
+b) It is dropped and an ICMP error is sent  
+c) It becomes encrypted  
+d) It is converted to IPv6  
+
+--- answer: b
+
+## Q190  
+What is the main purpose of the routing table?
+
+a) Store domain names  
+b) Determine where to forward packets  
+c) Store user login information  
+d) Translate MAC addresses  
+
+--- answer: b
+
+## Q191  
+Which route matches **all destinations** when no specific route exists?
+
+a) Host route  
+b) Static route  
+c) Default route  
+d) Loopback route  
+
+--- answer: c
+
+## Q192  
+What is the CIDR notation for a host route?
+
+a) /0  
+b) /8  
+c) /16  
+d) /32  
+
+--- answer: d
+
+## Q193  
+Which of the following best describes **longest prefix match**?
+
+a) The router chooses the route with the smallest prefix  
+b) The router chooses the route with the largest prefix length  
+c) The router chooses the first route in the table  
+d) The router chooses random routes  
+
+--- answer: b
+
+## Q194  
+Which message is used by routers to share distance-vector updates in RIP?
+
+a) Hello  
+b) Update  
+c) SYN  
+d) Discover  
+
+--- answer: b
+
+## Q195  
+Which of the following is an advantage of static routing?
+
+a) Automatically adapts to network changes  
+b) Low administrative overhead  
+c) Predictable routing paths  
+d) Requires router-to-router communication  
+
+--- answer: c
+
+## Q196  
+Which of the following is a disadvantage of static routing?
+
+a) High CPU usage  
+b) Slow convergence  
+c) Does not adapt to link failures  
+d) Uses hop count metric  
+
+--- answer: c
+
+## Q197  
+Which routing protocol is known as a path-vector protocol?
+
+a) RIP  
+b) OSPF  
+c) BGP  
+d) EIGRP  
+
+--- answer: c
+
+## Q198  
+What does a router use to decide between two equal-cost routes?
+
+a) TTL  
+b) NAT  
+c) Load balancing  
+d) DNS  
+
+--- answer: c
+
+## Q199  
+What does MTU stand for?
+
+a) Maximum Transfer Unit  
+b) Medium Transmission Utility  
+c) Multi-Tasking Unit  
+d) Maximum Token Usage  
+
+--- answer: a
+
+## Q200  
+Which layer is responsible for framing, MAC addressing, and error detection in Ethernet networks?
+
+a) Physical  
+b) Network  
+c) Data Link  
+d) Transport  
+
+--- answer: c
+
+## Q201  
+A MAC address is:
+
+a) A 16-bit binary number  
+b) A 32-bit logical address  
+c) A 48-bit hardware address  
+d) A 128-bit IPv6 address  
+
+--- answer: c
+
+## Q202  
+Which format is correct for a MAC address?
+
+a) 192.168.1.1  
+b) 00:1A:2B:3C:4D:5E  
+c) FF00::1  
+d) 255-255-255-0  
+
+--- answer: b
+
+## Q203  
+Which part of a MAC address identifies the device manufacturer?
+
+a) Last 24 bits  
+b) First 24 bits (OUI)  
+c) Middle 16 bits  
+d) First 8 bits only  
+
+--- answer: b
+
+## Q204  
+Which MAC address type is used to send packets to **all devices** in a LAN?
+
+a) Multicast  
+b) Unicast  
+c) Anycast  
+d) Broadcast  
+
+--- answer: d  
+(FF:FF:FF:FF:FF:FF)
+
+## Q205  
+Which MAC address type sends traffic to a **group** of devices?
+
+a) Unicast  
+b) Broadcast  
+c) Multicast  
+d) Loopback  
+
+--- answer: c
+
+## Q206  
+Which IEEE standard defines Ethernet?
+
+a) 802.11  
+b) 802.3  
+c) 802.1X  
+d) 802.15  
+
+--- answer: b
+
+## Q207  
+Which device learns MAC addresses and builds a forwarding table?
+
+a) Hub  
+b) Router  
+c) Switch  
+d) Modem  
+
+--- answer: c
+
+## Q208  
+Which device forwards frames out **all ports** except the incoming one?
+
+a) Switch  
+b) Router  
+c) Hub  
+d) Firewall  
+
+--- answer: c
+
+## Q209  
+Which statement about switches is correct?
+
+a) Switches operate at Layer 1  
+b) Switches reduce collisions by creating separate collision domains  
+c) Switches always flood all traffic  
+d) Switches use IP addresses for forwarding  
+
+--- answer: b
+
+## Q210  
+What does ARP stand for?
+
+a) Address Resolution Protocol  
+b) Automatic Routing Process  
+c) Access Relay Packet  
+d) Address Relay Program  
+
+--- answer: a
+
+## Q211  
+What is the purpose of ARP?
+
+a) Map IP → Domain  
+b) Map MAC → IP  
+c) Map IP → MAC  
+d) Map port → application  
+
+--- answer: c
+
+## Q212  
+What type of message is an ARP request?
+
+a) Unicast  
+b) Broadcast  
+c) Multicast  
+d) Anycast  
+
+--- answer: b
+
+## Q213  
+What type of message is an ARP reply?
+
+a) Broadcast  
+b) Multicast  
+c) Unicast  
+d) Flooded  
+
+--- answer: c
+
+## Q214  
+Which field is found in an Ethernet frame?
+
+a) Source port  
+b) IP header  
+c) TTL  
+d) FCS (Frame Check Sequence)  
+
+--- answer: d
+
+## Q215  
+What is the typical size of an Ethernet MTU?
+
+a) 512 bytes  
+b) 1024 bytes  
+c) 1500 bytes  
+d) 4096 bytes  
+
+--- answer: c
+
+## Q216  
+Which frame destination address will a switch **always flood**?
+
+a) Known unicast  
+b) Unknown unicast  
+c) Valid multicast  
+d) Its own MAC address  
+
+--- answer: b
+
+## Q217  
+What happens when two devices transmit at the same time in a hub-based network?
+
+a) No impact  
+b) Collision occurs  
+c) Only one frame passes  
+d) Frame is encrypted  
+
+--- answer: b
+
+## Q218  
+Which algorithm helps detect collisions in Ethernet?
+
+a) STP  
+b) CSMA/CD  
+c) OSPF  
+d) ACL  
+
+--- answer: b
+
+## Q219  
+What is a collision domain?
+
+a) A group of devices sharing the same IP  
+b) A network segment where collisions can occur  
+c) A VLAN container  
+d) A routing area  
+
+--- answer: b
+
+## Q220  
+Each port on a modern switch represents:
+
+a) A separate broadcast domain  
+b) A shared collision domain  
+c) A separate collision domain  
+d) Part of a hub segment  
+
+--- answer: c
+
+## Q221  
+Which device creates separate **broadcast domains**?
+
+a) Router  
+b) Switch  
+c) Hub  
+d) Repeater  
+
+--- answer: a
+
+## Q222  
+A broadcast domain is:
+
+a) All devices that receive broadcast frames  
+b) All devices on the internet  
+c) All routers in a network  
+d) A single VLAN only  
+
+--- answer: a
+
+## Q223  
+VLANs help create:
+
+a) More collision domains  
+b) More broadcast domains (logically)  
+c) Faster hubs  
+d) Physical cabling paths  
+
+--- answer: b
+
+## Q224  
+IEEE 802.1Q refers to:
+
+a) Wi-Fi standard  
+b) VLAN tagging  
+c) Fiber cabling  
+d) Routing updates  
+
+--- answer: b
+
+## Q225  
+Which part of a frame is modified when VLAN tagging is applied?
+
+a) IP header  
+b) FCS  
+c) Ethernet header  
+d) Port number  
+
+--- answer: c
+
+## Q226  
+Trunk links between switches:
+
+a) Carry only one VLAN  
+b) Carry multiple VLANs  
+c) Cannot carry tagged traffic  
+d) Are used only for internet connections  
+
+--- answer: b
+
+## Q227  
+Which VLAN is untagged by default on many switches?
+
+a) VLAN 10  
+b) VLAN 100  
+c) Native VLAN  
+d) Management VLAN  
+
+--- answer: c
+
+## Q228  
+Which VLAN typically handles switch remote management?
+
+a) VLAN 1 (default)  
+b) VLAN 999  
+c) VLAN 20  
+d) VLAN 50  
+
+--- answer: a
+
+## Q229  
+STP (Spanning Tree Protocol) is used to:
+
+a) Increase Wi-Fi speed  
+b) Prevent switching loops  
+c) Assign IP addresses  
+d) Encrypt Ethernet frames  
+
+--- answer: b
+
+## Q230  
+Which of the following can cause a switching loop?
+
+a) A broken cable  
+b) Duplicate MAC addresses  
+c) Two switches connected by multiple links without STP  
+d) A full disk  
+
+--- answer: c
+
+## Q231  
+What happens during a switching loop?
+
+a) Frames are dropped  
+b) Broadcast storms occur  
+c) All VLANs are deleted  
+d) No devices can communicate at Layer 1  
+
+--- answer: b
+
+## Q232  
+Which cable type is commonly used for Ethernet networks?
+
+a) Coaxial RG-6  
+b) UTP (Unshielded Twisted Pair)  
+c) HDMI  
+d) USB-C  
+
+--- answer: b
+
+## Q233  
+Which connector is used for Ethernet cables?
+
+a) RJ11  
+b) RJ45  
+c) LC  
+d) SC  
+
+--- answer: b
+
+## Q234  
+Which cable category supports speeds up to **1 Gbps**?
+
+a) Cat3  
+b) Cat5e  
+c) Cat1  
+d) Cat2  
+
+--- answer: b
+
+## Q235  
+Which cable type offers the **best immunity to electromagnetic interference**?
+
+a) UTP  
+b) Fiber optic  
+c) Coaxial  
+d) Cat5  
+
+--- answer: b
+
+## Q236  
+Which statement describes fiber optic communication?
+
+a) Uses electrical signals  
+b) Uses light signals  
+c) Uses radio waves  
+d) Uses sound waves  
+
+--- answer: b
+
+## Q237  
+Which term refers to weakening of a signal over distance?
+
+a) Attenuation  
+b) Noise  
+c) Crosstalk  
+d) Jitter  
+
+--- answer: a
+
+## Q238  
+Which term refers to unwanted interference between cable pairs?
+
+a) Crosstalk  
+b) Attenuation  
+c) Latency  
+d) Reflection  
+
+--- answer: a
+
+## Q239  
+Full-duplex Ethernet allows:
+
+a) Only one device to transmit at a time  
+b) Both devices to transmit and receive simultaneously  
+c) Only receiving data  
+d) Communication only through hubs  
+
+--- answer: b
+
+## Q240  
+Which Ethernet speed corresponds to **Fast Ethernet**?
+
+a) 10 Mbps  
+b) 100 Mbps  
+c) 1 Gbps  
+d) 10 Gbps  
+
+--- answer: b
+
+## Q241  
+Which Ethernet standard supports 1 Gbps speed?
+
+a) 10BASE-T  
+b) 100BASE-TX  
+c) 1000BASE-T  
+d) 1000BASE-SX  
+
+--- answer: c
+
+## Q242  
+What is the maximum segment length of **1000BASE-T** over copper?
+
+a) 10 meters  
+b) 50 meters  
+c) 100 meters  
+d) 200 meters  
+
+--- answer: c
+
+## Q243  
+Which fiber standard is used for **long distance** communication?
+
+a) Multimode fiber  
+b) Single-mode fiber  
+c) Plastic fiber  
+d) Copper-fiber hybrid  
+
+--- answer: b
+
+## Q244  
+Which device regenerates and cleans a signal?
+
+a) Repeater  
+b) Hub  
+c) Switch  
+d) Router  
+
+--- answer: a
+
+## Q245  
+Which device separates collision domains but **not** broadcast domains?
+
+a) Router  
+b) Switch  
+c) Firewall  
+d) Bridge  
+
+--- answer: b
+
+## Q246  
+What is the primary purpose of a NIC?
+
+a) Store IP addresses  
+b) Provide a physical interface for network communication  
+c) Host virtual machines  
+d) Assign MAC addresses to switches  
+
+--- answer: b
+
+## Q247  
+Which statement is true about Ethernet?
+
+a) It is connection-oriented  
+b) It uses a best-effort delivery model  
+c) It guarantees delivery  
+d) It replaces IP routing  
+
+--- answer: b
+
+## Q248  
+Which Ethernet field helps detect transmission errors?
+
+a) EtherType  
+b) FCS  
+c) VLAN ID  
+d) TTL  
+
+--- answer: b
+
+## Q249  
+Which type of traffic is forwarded to **all devices** in the same broadcast domain?
+
+a) Multicast  
+b) Unicast  
+c) Anycast  
+d) Broadcast  
+
+--- answer: d
+
+## Q250  
+Which term describes the wireless coverage area provided by a single access point?
+
+a) Cell  
+b) Zone  
+c) Beacon  
+d) Frame  
+
+--- answer: a
+
+## Q251  
+Which IEEE standard defines Wi-Fi?
+
+a) 802.3  
+b) 802.11  
+c) 802.1X  
+d) 802.15  
+
+--- answer: b
+
+## Q252  
+Which Wi-Fi frequency band generally provides **better range**?
+
+a) 5 GHz  
+b) 2.4 GHz  
+c) 6 GHz  
+d) 60 GHz  
+
+--- answer: b
+
+## Q253  
+Which Wi-Fi band typically provides **higher speed** but shorter range?
+
+a) 2.4 GHz  
+b) 5 GHz  
+c) 1 GHz  
+d) 900 MHz  
+
+--- answer: b
+
+## Q254  
+A Wi-Fi network name is also known as:
+
+a) BSSID  
+b) SSID  
+c) ESSID  
+d) VLAN ID  
+
+--- answer: b
+
+## Q255  
+What does BSSID represent?
+
+a) The Wi-Fi password  
+b) The MAC address of the access point radio  
+c) The network name  
+d) The router serial number  
+
+--- answer: b
+
+## Q256  
+What term describes the strength of a wireless signal?
+
+a) MTU  
+b) RTT  
+c) RSSI  
+d) VLAN  
+
+--- answer: c
+
+## Q257  
+An RSSI value of –40 dBm indicates:
+
+a) Very weak signal  
+b) Moderate signal  
+c) Very strong signal  
+d) No connection  
+
+--- answer: c
+
+## Q258  
+Which wireless security protocol is **no longer considered secure**?
+
+a) WPA3  
+b) WPA2  
+c) WPA  
+d) WEP  
+
+--- answer: d
+
+## Q259  
+Which wireless security protocol is currently the most secure?
+
+a) WPA  
+b) WEP  
+c) WPA2  
+d) WPA3  
+
+--- answer: d
+
+## Q260  
+Which authentication method uses IEEE 802.1X?
+
+a) Enterprise Wi-Fi  
+b) Home WPA2-PSK  
+c) Open Wi-Fi  
+d) Bluetooth pairing  
+
+--- answer: a
+
+## Q261  
+What is the main purpose of a Wi-Fi channel?
+
+a) Identify devices  
+b) Determine Wi-Fi password  
+c) Separate wireless frequencies to avoid interference  
+d) Increase signal strength  
+
+--- answer: c
+
+## Q262  
+Which 2.4 GHz channels do **not overlap**?
+
+a) 1, 2, 3  
+b) 6, 7, 8  
+c) 1, 6, 11  
+d) 3, 9, 13  
+
+--- answer: c
+
+## Q263  
+Which factor MOST affects Wi-Fi signal quality?
+
+a) Screen resolution  
+b) Interference from other networks  
+c) CPU temperature  
+d) Browser type  
+
+--- answer: b
+
+## Q264  
+Which term describes Wi-Fi interference from devices like microwaves or cordless phones?
+
+a) Crosstalk  
+b) Electromagnetic interference (EMI)  
+c) Multipathing  
+d) Backscatter  
+
+--- answer: b
+
+## Q265  
+What happens when two access points are configured on the **same channel**?
+
+a) Performance improves  
+b) Signals cancel out entirely  
+c) Channel congestion and interference increase  
+d) The APs automatically shut down  
+
+--- answer: c
+
+## Q266  
+Which Wi-Fi mode allows devices to communicate **directly** without an access point?
+
+a) Infrastructure mode  
+b) Ad-hoc mode  
+c) Mesh mode  
+d) Bridge mode  
+
+--- answer: b
+
+## Q267  
+Which technology allows a Wi-Fi network to extend coverage across multiple coordinated access points?
+
+a) Mesh Wi-Fi  
+b) Bluetooth  
+c) NFC  
+d) Satellite  
+
+--- answer: a
+
+## Q268  
+Which feature helps clients roam between access points smoothly?
+
+a) DHCP  
+b) 802.11r  
+c) NAT  
+d) VLAN tagging  
+
+--- answer: b
+
+## Q269  
+Which Wi-Fi standard operates only at 2.4 GHz?
+
+a) 802.11n  
+b) 802.11ac  
+c) 802.11ax  
+d) 802.11b  
+
+--- answer: d
+
+## Q270  
+Which Wi-Fi standard introduced MU-MIMO?
+
+a) 802.11b  
+b) 802.11g  
+c) 802.11n  
+d) 802.11ac  
+
+--- answer: d
+
+## Q271  
+What does MU-MIMO improve?
+
+a) Signal encryption  
+b) Multi-user performance  
+c) Channel numbering  
+d) Battery life  
+
+--- answer: b
+
+## Q272  
+Which Wi-Fi standard supports speeds in the **gigabit range**?
+
+a) 802.11a  
+b) 802.11g  
+c) 802.11ac  
+d) 802.11b  
+
+--- answer: c
+
+## Q273  
+What is the role of a wireless access point?
+
+a) Convert analog to digital  
+b) Provide wireless connectivity to a wired network  
+c) Manage routing tables  
+d) Assign public IPs  
+
+--- answer: b
+
+## Q274  
+Which of the following is an advantage of 5 GHz compared to 2.4 GHz?
+
+a) Better penetration through walls  
+b) Less interference  
+c) Longer range  
+d) Lower power consumption  
+
+--- answer: b
+
+## Q275  
+Which of the following is a disadvantage of 5 GHz?
+
+a) More interference  
+b) Supports fewer channels  
+c) Shorter range  
+d) Slower speeds  
+
+--- answer: c
+
+## Q276  
+What does WPS stand for?
+
+a) Wireless Protection Service  
+b) Wi-Fi Protected Setup  
+c) Wireless Password System  
+d) Wavelength Packet Service  
+
+--- answer: b
+
+## Q277  
+Which WPS method is considered insecure?
+
+a) Push-button  
+b) PIN  
+c) NFC tap  
+d) QR scan  
+
+--- answer: b
+
+## Q278  
+Which device broadcasts Wi-Fi beacons?
+
+a) Switch  
+b) Router or Access Point  
+c) Firewall  
+d) Repeater only  
+
+--- answer: b
+
+## Q279  
+Which statement about SSID broadcasting is correct?
+
+a) Disabling SSID makes Wi-Fi more secure  
+b) Hidden SSID still transmits beacon frames  
+c) Hidden SSID prevents all attacks  
+d) SSID must always be hidden by law  
+
+--- answer: b
+
+## Q280  
+What is the typical maximum range of indoor 2.4 GHz Wi-Fi?
+
+a) 5–10 meters  
+b) 20–45 meters  
+c) 80–120 meters  
+d) 150–200 meters  
+
+--- answer: b
+
+## Q281  
+What happens when a wireless client moves far from an AP?
+
+a) Data rate decreases  
+b) Channel changes automatically  
+c) IPv4 address changes  
+d) Network switches to WPA3  
+
+--- answer: a
+
+## Q282  
+Which factor MOST reduces Wi-Fi speed?
+
+a) Strong RSSI  
+b) Channel bonding  
+c) Physical obstacles (walls)  
+d) Using WPA3  
+
+--- answer: c
+
+## Q283  
+Which statement describes a Wi-Fi **beacon frame**?
+
+a) Requests data from a server  
+b) Advertises the presence and capabilities of an access point  
+c) Transfers user data  
+d) Moves a device to another channel  
+
+--- answer: b
+
+## Q284  
+Which term describes the automatic IP configuration used when DHCP fails?
+
+a) Private IP  
+b) APIPA  
+c) Static IP  
+d) Loopback  
+
+--- answer: b
+
+## Q285  
+A Wi-Fi repeater works by:
+
+a) Translating IP packets to MAC addresses  
+b) Extending wireless coverage by re-transmitting the signal  
+c) Assigning ports to applications  
+d) Encrypting the entire LAN  
+
+--- answer: b
+
+## Q286  
+Which Wi-Fi security feature protects networks from unauthorized access?
+
+a) VLANs  
+b) WPA2/WPA3  
+c) ICMP  
+d) NAT  
+
+--- answer: b
+
+## Q287  
+Which of the following uses radio waves to transmit data?
+
+a) Fiber optic  
+b) Ethernet  
+c) Wi-Fi  
+d) HDMI  
+
+--- answer: c
+
+## Q288  
+In a wireless network, what does “channel overlap” cause?
+
+a) Higher RSSI  
+b) Lower interference  
+c) Increased collisions and lower performance  
+d) Faster roaming  
+
+--- answer: c
+
+## Q289  
+Which device can operate as both a router and access point in home networks?
+
+a) Switch  
+b) Modem  
+c) Home wireless router  
+d) Layer 3 switch  
+
+--- answer: c
+
+## Q290  
+Which technology allows multiple APs to share a single SSID across a building?
+
+a) Bluetooth  
+b) IR remote  
+c) Wireless mesh  
+d) Ethernet hub  
+
+--- answer: c
+
+## Q291  
+Which 802.11 standard introduced OFDM modulation?
+
+a) 802.11b  
+b) 802.11a  
+c) 802.11ax  
+d) 802.11g  
+
+--- answer: b
+
+## Q292  
+Which protocol is responsible for determining roaming decisions?
+
+a) DHCP  
+b) ARP  
+c) 802.11r  
+d) BGP  
+
+--- answer: c
+
+## Q293  
+Which Wi-Fi protection mechanism prevents unauthorized association?
+
+a) WPA3  
+b) MAC filtering  
+c) NAT  
+d) DHCP snooping  
+
+--- answer: b
+
+## Q294  
+What is the purpose of RTS/CTS in Wi-Fi?
+
+a) Encrypt frames  
+b) Reduce hidden node collisions  
+c) Assign channels  
+d) Increase SSID length  
+
+--- answer: b
+
+## Q295  
+Which term describes the problem where two devices cannot hear each other but interfere at an AP?
+
+a) Sticky client  
+b) Hidden node problem  
+c) MAC flooding  
+d) Beacon attack  
+
+--- answer: b
+
+## Q296  
+Wi-Fi devices use which method to avoid collisions?
+
+a) CSMA/CD  
+b) CSMA/CA  
+c) Token passing  
+d) TDMA  
+
+--- answer: b
+
+## Q297  
+Which Wi-Fi feature improves speed by using multiple antennas?
+
+a) ARP  
+b) MIMO  
+c) VPN  
+d) ICMP  
+
+--- answer: b
+
+## Q298  
+Which wireless mode allows AP-to-AP communication to extend range?
+
+a) Infrastructure  
+b) Ad-hoc  
+c) Repeater mode  
+d) DMZ mode  
+
+--- answer: c
+
+## Q299  
+Which 802.11 standard supports both 2.4 GHz and 5 GHz bands?
+
+a) 802.11g  
+b) 802.11b  
+c) 802.11n  
+d) 802.11ac  
+
+--- answer: c
+
+## Q300  
+Which term describes the practice of dividing a physical network into multiple logical networks?
+
+a) Subnetting  
+b) VLAN  
+c) NAT  
+d) Tunneling  
+
+--- answer: b
+
+## Q301  
+Which device typically performs Network Address Translation (NAT)?
+
+a) Switch  
+b) Router  
+c) Access point  
+d) Repeater  
+
+--- answer: b
+
+## Q302  
+What is the main purpose of NAT?
+
+a) Assign MAC addresses  
+b) Allow multiple private IPs to share a single public IP  
+c) Improve Wi-Fi performance  
+d) Encrypt packets  
+
+--- answer: b
+
+## Q303  
+Which NAT method changes only the source IP address?
+
+a) DNAT  
+b) SNAT  
+c) PAT  
+d) Static NAT  
+
+--- answer: b
+
+## Q304  
+PAT (Port Address Translation) allows:
+
+a) One private IP to have multiple public IPs  
+b) Multiple private IPs to share one public IP using port numbers  
+c) MAC address mapping  
+d) Routing loops prevention  
+
+--- answer: b
+
+## Q305  
+Which protocol is used to test basic network connectivity?
+
+a) DNS  
+b) ICMP  
+c) FTP  
+d) ARP  
+
+--- answer: b
+
+## Q306  
+Which command is used to resolve a domain name to an IP address?
+
+a) traceroute  
+b) ping  
+c) nslookup  
+d) arp  
+
+--- answer: c
+
+## Q307  
+A successful ping reply indicates:
+
+a) DNS is resolving correctly  
+b) Layer 7 communication works  
+c) Network connectivity to the destination exists at Layer 3  
+d) No packet loss on the internet  
+
+--- answer: c
+
+## Q308  
+Which tool shows the path packets take through routers?
+
+a) netstat  
+b) traceroute / tracert  
+c) ipconfig  
+d) nslookup  
+
+--- answer: b
+
+## Q309  
+Which term describes the time it takes for a packet to travel from source to destination?
+
+a) Bandwidth  
+b) Latency  
+c) Throughput  
+d) Jitter  
+
+--- answer: b
+
+## Q310  
+Which term describes inconsistent latency?
+
+a) Bandwidth  
+b) Crosstalk  
+c) Jitter  
+d) Fragmentation  
+
+--- answer: c
+
+## Q311  
+Which metric is MOST important for video conferencing?
+
+a) High jitter  
+b) High latency  
+c) Low jitter  
+d) Low bandwidth  
+
+--- answer: c
+
+## Q312  
+Which metric determines the **capacity** of a communication channel?
+
+a) Latency  
+b) Throughput  
+c) Bandwidth  
+d) MTU  
+
+--- answer: c
+
+## Q313  
+Which factor MOST affects throughput?
+
+a) Cable color  
+b) Network congestion  
+c) Screen brightness  
+d) Wi-Fi password complexity  
+
+--- answer: b
+
+## Q314  
+Which device creates separate collision domains but a single broadcast domain?
+
+a) Router  
+b) Switch  
+c) Hub  
+d) Firewall  
+
+--- answer: b
+
+## Q315  
+Which device creates separate broadcast domains?
+
+a) Switch  
+b) Router  
+c) Access point  
+d) NIC  
+
+--- answer: b
+
+## Q316  
+Which protocol is used to automatically configure IPv6 addresses without DHCP?
+
+a) NDP  
+b) ARP  
+c) SLAAC  
+d) ICMP  
+
+--- answer: c
+
+## Q317  
+Which IPv6 address type allows multiple devices to share a single address that routes to the nearest node?
+
+a) Anycast  
+b) Broadcast  
+c) Unicast  
+d) Multicast  
+
+--- answer: a
+
+## Q318  
+Which IPv6 address begins with **ff00::/8**?
+
+a) Anycast  
+b) Unicast  
+c) Link-local  
+d) Multicast  
+
+--- answer: d
+
+## Q319  
+Which part of IPv6 does not exist in IPv4?
+
+a) Subnet mask  
+b) Header  
+c) Fragmentation  
+d) Link-local addressing  
+
+--- answer: d
+
+## Q320  
+Which field was removed from IPv6 to simplify routing?
+
+a) Version  
+b) TTL  
+c) Header checksum  
+d) Next header  
+
+--- answer: c
+
+## Q321  
+Which IPv6 feature automatically configures routers and hosts?
+
+a) DHCPv6  
+b) SLAAC  
+c) ARP  
+d) NAT64  
+
+--- answer: b
+
+## Q322  
+Which addressing method is NOT used in IPv6?
+
+a) Broadcast  
+b) Multicast  
+c) Anycast  
+d) Unicast  
+
+--- answer: a
+
+## Q323  
+Which routing method sends traffic across multiple equal-cost paths?
+
+a) Static routing  
+b) Split horizon  
+c) ECMP  
+d) NAT  
+
+--- answer: c  
+(ECMP = Equal-Cost Multi-Path)
+
+## Q324  
+Distance-vector routing protocols share which type of information?
+
+a) Entire network topology  
+b) Distance to destination networks  
+c) Port numbers  
+d) MAC addresses  
+
+--- answer: b
+
+## Q325  
+Link-state routing protocols share:
+
+a) Only hop count  
+b) Full topology information  
+c) Only default routes  
+d) DNS entries  
+
+--- answer: b
+
+## Q326  
+Which statement about convergence time is correct?
+
+a) Faster convergence is always better  
+b) Slower convergence improves stability  
+c) Convergence applies only to NAT  
+d) Convergence happens only in IPv6  
+
+--- answer: a
+
+## Q327  
+Which routing protocol is designed for large enterprise networks and uses areas?
+
+a) RIP  
+b) OSPF  
+c) BGP  
+d) EIGRP  
+
+--- answer: b
+
+## Q328  
+Which OSPF packet type establishes neighbor relationships?
+
+a) LSA  
+b) Hello  
+c) Ack  
+d) Query  
+
+--- answer: b
+
+## Q329  
+Which factor does OSPF use for cost calculation by default?
+
+a) Hop count  
+b) Delay  
+c) Bandwidth  
+d) MTU  
+
+--- answer: c
+
+## Q330  
+Which metric does RIP use?
+
+a) Latency  
+b) Bandwidth  
+c) Hop count  
+d) Reliability  
+
+--- answer: c
+
+## Q331  
+Which routing protocol uses DUAL (Diffusing Update Algorithm)?
+
+a) RIP  
+b) OSPF  
+c) EIGRP  
+d) ISIS  
+
+--- answer: c
+
+## Q332  
+Which statement best describes BGP?
+
+a) Interior gateway protocol  
+b) Link-state protocol  
+c) Path-vector protocol  
+d) Distance-vector protocol  
+
+--- answer: c
+
+## Q333  
+Which protocol is known as the “protocol of the internet” for inter-AS routing?
+
+a) RIP  
+b) OSPF  
+c) EIGRP  
+d) BGP  
+
+--- answer: d
+
+## Q334  
+Which type of routing entry represents “all networks”?
+
+a) /8  
+b) /16  
+c) /24  
+d) 0.0.0.0/0  
+
+--- answer: d
+
+## Q335  
+Which statement about routing tables is correct?
+
+a) Routers forward packets to every interface  
+b) Packets follow the route with the longest prefix match  
+c) Smallest prefix wins  
+d) All packets go to the default route  
+
+--- answer: b
+
+## Q336  
+What does “administrative distance” measure?
+
+a) DNS priority  
+b) Trustworthiness of a route source  
+c) Packet size  
+d) MTU limit  
+
+--- answer: b
+
+## Q337  
+Which route type has the **lowest** administrative distance (most trusted)?
+
+a) OSPF  
+b) Static  
+c) Connected  
+d) RIP  
+
+--- answer: c
+
+## Q338  
+Which route will a router choose FIRST?
+
+a) Connected route  
+b) Static route  
+c) EIGRP route  
+d) RIP route  
+
+--- answer: a  
+(Connected AD = 0)
+
+## Q339  
+Which command displays the routing table?
+
+a) ping  
+b) show routes  
+c) tracert  
+d) netstat -r  
+
+--- answer: d
+
+## Q340  
+Which protocol helps routers discover other directly connected routers?
+
+a) CDP  
+b) ARP  
+c) ICMP  
+d) DNS  
+
+--- answer: a
+
+## Q341  
+Which statement about CDP is correct?
+
+a) Works only on Windows  
+b) Cisco proprietary discovery protocol  
+c) Replaces DHCP  
+d) Encrypts routing updates  
+
+--- answer: b
+
+## Q342  
+LLDP is used for:
+
+a) IP address assignment  
+b) Device discovery across vendors  
+c) Packet fragmentation  
+d) Encrypting routing protocols  
+
+--- answer: b
+
+## Q343  
+Which device stores a MAC address table?
+
+a) Hub  
+b) Repeater  
+c) Switch  
+d) Router  
+
+--- answer: c
+
+## Q344  
+A router uses ARP to:
+
+a) Learn other routers  
+b) Discover DNS servers  
+c) Resolve IP → MAC on local networks  
+d) Forward multicast packets  
+
+--- answer: c
+
+## Q345  
+The time a router keeps an ARP entry before refreshing it is called:
+
+a) Time To Live  
+b) ARP timeout  
+c) Latency threshold  
+d) Broadcast interval  
+
+--- answer: b
+
+## Q346  
+Fragmentation in IPv4 occurs when:
+
+a) TTL is too low  
+b) MTU is smaller than packet size  
+c) DNS fails  
+d) Wi-Fi drops frames  
+
+--- answer: b
+
+## Q347  
+Which device typically prevents fragmentation by using Path MTU Discovery?
+
+a) Switch  
+b) Router  
+c) Access point  
+d) Firewall  
+
+--- answer: b
+
+## Q348  
+Which protocol carries fragmentation-related messages such as “fragmentation needed”?
+
+a) TCP  
+b) DHCP  
+c) ICMP  
+d) ARP  
+
+--- answer: c
+
+## Q349  
+Which IPv6 field replaces the IPv4 TTL field?
+
+a) Hop Limit  
+b) Flow Label  
+c) Next Header  
+d) Version  
+
+--- answer: a
+
+## Q350  
+Which security principle ensures that only authorized users can access a resource?
+
+a) Integrity  
+b) Confidentiality  
+c) Availability  
+d) Authenticity  
+
+--- answer: b
+
+## Q351  
+Which security principle ensures that data is not altered during transmission?
+
+a) Confidentiality  
+b) Availability  
+c) Integrity  
+d) Authentication  
+
+--- answer: c
+
+## Q352  
+Which security principle ensures that resources are accessible when needed?
+
+a) Availability  
+b) Confidentiality  
+c) Integrity  
+d) Non-repudiation  
+
+--- answer: a
+
+## Q353  
+Which device filters traffic based on preconfigured rules?
+
+a) Hub  
+b) Switch  
+c) Firewall  
+d) Access point  
+
+--- answer: c
+
+## Q354  
+Which type of firewall filters packets based on **IP, port, and protocol**?
+
+a) Stateful firewall  
+b) Packet-filtering firewall  
+c) Application firewall  
+d) NAT firewall  
+
+--- answer: b
+
+## Q355  
+Which firewall type tracks the **state** of connections?
+
+a) Packet-filtering firewall  
+b) Stateful firewall  
+c) DNS firewall  
+d) Static firewall  
+
+--- answer: b
+
+## Q356  
+Which protocol is commonly used for **encrypted** remote management?
+
+a) Telnet  
+b) SSH  
+c) HTTP  
+d) SNMPv1  
+
+--- answer: b
+
+## Q357  
+Which version of SNMP provides encryption?
+
+a) SNMPv1  
+b) SNMPv2  
+c) SNMPv3  
+d) SNMP-Lite  
+
+--- answer: c
+
+## Q358  
+Which mechanism hides internal private IP addresses from the internet?
+
+a) DNS  
+b) DHCP  
+c) NAT  
+d) ARP  
+
+--- answer: c
+
+## Q359  
+Which attack floods a network with excessive traffic to make services unavailable?
+
+a) MITM  
+b) SQL Injection  
+c) DDoS  
+d) DNS poisoning  
+
+--- answer: c
+
+## Q360  
+Which term describes an attack where the attacker intercepts communication between two devices?
+
+a) MITM  
+b) Brute force  
+c) DDoS  
+d) Replay attack  
+
+--- answer: a
+
+## Q361  
+Which attack attempts every possible password combination?
+
+a) Dictionary attack  
+b) Brute-force attack  
+c) MITM  
+d) Spoofing  
+
+--- answer: b
+
+## Q362  
+Which attack involves pretending to be another device on the network?
+
+a) Spoofing  
+b) Flooding  
+c) Sniffing  
+d) Fragmentation  
+
+--- answer: a
+
+## Q363  
+Which term describes capturing network traffic for analysis?
+
+a) Spoofing  
+b) Sniffing  
+c) Flooding  
+d) Looping  
+
+--- answer: b
+
+## Q364  
+Which tool is commonly used for packet sniffing?
+
+a) Wireshark  
+b) ipconfig  
+c) tracert  
+d) arp  
+
+--- answer: a
+
+## Q365  
+Which wireless attack attempts to trick users into connecting to a fake Wi-Fi network?
+
+a) Evil twin attack  
+b) Replay attack  
+c) MAC flooding  
+d) Port scanning  
+
+--- answer: a
+
+## Q366  
+Which Wi-Fi security algorithm is considered outdated and insecure?
+
+a) WPA3  
+b) WPA2  
+c) WEP  
+d) AES  
+
+--- answer: c
+
+## Q367  
+Which encryption method is used by WPA2?
+
+a) DES  
+b) AES  
+c) RC4  
+d) MD5  
+
+--- answer: b
+
+## Q368  
+Which protocol secures communications at the Transport layer?
+
+a) SSL/TLS  
+b) DHCP  
+c) ARP  
+d) FTP  
+
+--- answer: a
+
+## Q369  
+Which VPN protocol uses SSL/TLS for encryption?
+
+a) IPsec  
+b) OpenVPN  
+c) GRE  
+d) L2TP-only  
+
+--- answer: b
+
+## Q370  
+Which VPN technology secures IP packets and works in tunnel or transport mode?
+
+a) L2TP  
+b) PPTP  
+c) IPsec  
+d) SSH  
+
+--- answer: c
+
+## Q371  
+Which protocol is commonly used for secure web browsing?
+
+a) HTTP  
+b) HTTPS  
+c) FTP  
+d) Telnet  
+
+--- answer: b
+
+## Q372  
+Which part of a digital certificate verifies identity?
+
+a) Public key  
+b) Private key  
+c) Certificate authority (CA)  
+d) MAC address  
+
+--- answer: c
+
+## Q373  
+Which hash function is considered cryptographically weak?
+
+a) SHA-256  
+b) SHA-1  
+c) MD5  
+d) bcrypt  
+
+--- answer: c
+
+## Q374  
+Which password type is most secure?
+
+a) "password123"  
+b) User’s birthday  
+c) Random 12-character mix  
+d) Pet’s name  
+
+--- answer: c
+
+## Q375  
+Which method increases password security?
+
+a) Using dictionary words  
+b) Keeping the same password forever  
+c) Enforcing complexity and rotation policies  
+d) Writing the password on your monitor  
+
+--- answer: c
+
+## Q376  
+Which device detects suspicious behavior and alerts administrators?
+
+a) IDS  
+b) IPS  
+c) Firewall  
+d) Router  
+
+--- answer: a
+
+## Q377  
+Which device can automatically block malicious traffic in real time?
+
+a) IDS  
+b) IPS  
+c) Hub  
+d) Switch  
+
+--- answer: b
+
+## Q378  
+Which attack targets ARP tables in a network?
+
+a) ARP poisoning  
+b) DNS hijacking  
+c) SQL injection  
+d) DDoS  
+
+--- answer: a
+
+## Q379  
+Which security technique limits which MAC addresses can connect to a switch port?
+
+a) DHCP snooping  
+b) Port security  
+c) NAT  
+d) VLAN tagging  
+
+--- answer: b
+
+## Q380  
+Which feature prevents rogue DHCP servers?
+
+a) VLANs  
+b) DHCP snooping  
+c) ARP inspection  
+d) Port mirroring  
+
+--- answer: b
+
+## Q381  
+Which feature prevents ARP spoofing attacks?
+
+a) Dynamic ARP Inspection  
+b) NAT  
+c) PAT  
+d) VLAN pruning  
+
+--- answer: a
+
+## Q382  
+Which command-line tool checks open ports?
+
+a) ping  
+b) netstat  
+c) ipconfig  
+d) arp  
+
+--- answer: b
+
+## Q383  
+What is port scanning used for?
+
+a) Testing Wi-Fi range  
+b) Identifying open services  
+c) Assigning IP addresses  
+d) Encrypting data  
+
+--- answer: b
+
+## Q384  
+Which port does HTTPS use?
+
+a) 21  
+b) 22  
+c) 80  
+d) 443  
+
+--- answer: d
+
+## Q385  
+Which port does SSH use?
+
+a) 23  
+b) 22  
+c) 53  
+d) 110  
+
+--- answer: b
+
+## Q386  
+Which term refers to an email scam attempting to steal personal data?
+
+a) Sniffing  
+b) Phishing  
+c) Spoofing  
+d) Flooding  
+
+--- answer: b
+
+## Q387  
+Which security concept ensures that users cannot deny actions they performed?
+
+a) Integrity  
+b) Confidentiality  
+c) Non-repudiation  
+d) Encryption  
+
+--- answer: c
+
+## Q388  
+What is the purpose of a DMZ (Demilitarized Zone)?
+
+a) Increase Wi-Fi speed  
+b) Isolate public-facing servers from internal networks  
+c) Replace VLANs  
+d) Encrypt LAN traffic  
+
+--- answer: b
+
+## Q389  
+Which protocol is used for secure file transfer using SSH?
+
+a) FTP  
+b) TFTP  
+c) SFTP  
+d) SMTP  
+
+--- answer: c
+
+## Q390  
+Which best describes “least privilege”?
+
+a) Users have full admin access  
+b) Users get the minimum access needed to perform tasks  
+c) Users share all passwords  
+d) All users have the same role  
+
+--- answer: b
+
+## Q391  
+What is the purpose of failover in network security?
+
+a) Encrypt traffic  
+b) Provide a backup system in case of failure  
+c) Increase routing speed  
+d) Delete old logs  
+
+--- answer: b
+
+## Q392  
+Which log type tracks successful and failed login attempts?
+
+a) System logs  
+b) Authentication logs  
+c) Application logs  
+d) Debug logs  
+
+--- answer: b
+
+## Q393  
+Which security device inspects traffic at Layer 7?
+
+a) Basic firewall  
+b) Packet filter  
+c) Application firewall  
+d) Hub  
+
+--- answer: c
+
+## Q394  
+A digital signature ensures:
+
+a) Confidentiality only  
+b) Integrity and authentication  
+c) MAC address visibility  
+d) Faster routing  
+
+--- answer: b
+
+## Q395  
+Which technique helps secure a Wi-Fi network against unauthorized access?
+
+a) Using WPS PIN  
+b) Broadcasting SSID  
+c) Using WPA3 encryption  
+d) Leaving network open  
+
+--- answer: c
+
+## Q396  
+What is two-factor authentication (2FA)?
+
+a) Password + username  
+b) Two passwords  
+c) Password + additional verification method  
+d) Two different IP addresses  
+
+--- answer: c
+
+## Q397  
+Which device filters traffic based on Layer 7 patterns?
+
+a) IDS  
+b) Layer 7 firewall  
+c) Switch  
+d) Bridge  
+
+--- answer: b
+
+## Q398  
+Which cybersecurity measure involves regularly updating systems?
+
+a) Patch management  
+b) VLAN pruning  
+c) ARP inspection  
+d) Trunking  
+
+--- answer: a
+
+## Q399  
+What is the main purpose of encryption?
+
+a) Increase bandwidth  
+b) Hide data from unauthorized users  
+c) Assign IP addresses  
+d) Improve signal strength  
+
+--- answer: b
+
+## Q400  
+Which layer of the OSI model converts digital data into physical signals?
+
+a) Data Link  
+b) Network  
+c) Transport  
+d) Physical  
+
+--- answer: d
+
+## Q401  
+Which type of cable uses light to transmit data?
+
+a) UTP  
+b) STP  
+c) Fiber optic  
+d) Coaxial  
+
+--- answer: c
+
+## Q402  
+Which fiber type is commonly used for **long-distance** communication?
+
+a) Multimode  
+b) Single-mode  
+c) Plastic fiber  
+d) Copper-fiber hybrid  
+
+--- answer: b
+
+## Q403  
+Which connector is typically used for fiber optic cables?
+
+a) RJ45  
+b) LC  
+c) HDMI  
+d) RJ11  
+
+--- answer: b
+
+## Q404  
+Which connector is commonly used for Ethernet over twisted pair?
+
+a) LC  
+b) RJ45  
+c) SC  
+d) BNC  
+
+--- answer: b
+
+## Q405  
+Which category of twisted pair cable supports speeds up to **10 Gbps**?
+
+a) Cat5  
+b) Cat5e  
+c) Cat6a  
+d) Cat3  
+
+--- answer: c
+
+## Q406  
+What does UTP stand for?
+
+a) Universal Transmission Protocol  
+b) Unshielded Twisted Pair  
+c) Unified Transport Platform  
+d) Unlocked Transmission Path  
+
+--- answer: b
+
+## Q407  
+Which term describes the weakening of a signal over distance?
+
+a) Amplification  
+b) Attenuation  
+c) Crosstalk  
+d) Interference  
+
+--- answer: b
+
+## Q408  
+Which term describes interference between adjacent cable pairs?
+
+a) Attenuation  
+b) Reflection  
+c) Crosstalk  
+d) Multipathing  
+
+--- answer: c
+
+## Q409  
+Which device boosts and regenerates a weakened signal?
+
+a) Hub  
+b) Router  
+c) Repeater  
+d) Firewall  
+
+--- answer: c
+
+## Q410  
+Which Ethernet standard operates at **10 Mbps**?
+
+a) 100BASE-TX  
+b) 10BASE-T  
+c) 1000BASE-T  
+d) 10GBASE-SR  
+
+--- answer: b
+
+## Q411  
+Which Ethernet standard supports **100 Mbps**?
+
+a) 10BASE-T  
+b) 100BASE-TX  
+c) 1000BASE-T  
+d) 10GBASE-T  
+
+--- answer: b
+
+## Q412  
+Which Ethernet standard provides **1 Gbps** speeds?
+
+a) 100BASE-TX  
+b) 1000BASE-T  
+c) 10BASE-T  
+d) 10GBASE-LR  
+
+--- answer: b
+
+## Q413  
+Which Ethernet standard provides **10 Gbps** speeds over fiber?
+
+a) 10GBASE-T  
+b) 10GBASE-SR  
+c) 100BASE-T  
+d) 1000BASE-T  
+
+--- answer: b
+
+## Q414  
+What is the maximum cable length for twisted pair Ethernet?
+
+a) 50 meters  
+b) 75 meters  
+c) 100 meters  
+d) 150 meters  
+
+--- answer: c
+
+## Q415  
+What is the maximum recommended distance for multimode fiber?
+
+a) 100 meters  
+b) 300–400 meters (depending on standard)  
+c) 5 kilometers  
+d) 40 kilometers  
+
+--- answer: b
+
+## Q416  
+What is the main disadvantage of coaxial cable for modern networks?
+
+a) Too expensive  
+b) Low bandwidth and limited scalability  
+c) Too flexible  
+d) Requires fiber transceivers  
+
+--- answer: b
+
+## Q417  
+Which type of signal encoding uses two voltage levels to represent bits?
+
+a) Manchester  
+b) NRZ  
+c) QAM  
+d) OFDM  
+
+--- answer: b
+
+## Q418  
+Which encoding scheme transitions in the middle of the bit period to reduce clock mismatch?
+
+a) NRZ  
+b) Manchester  
+c) QAM  
+d) QPSK  
+
+--- answer: b
+
+## Q419  
+What does EMI stand for?
+
+a) Ethernet Media Interruption  
+b) Electromagnetic Interference  
+c) External Media Input  
+d) Enhanced Modulation Index  
+
+--- answer: b
+
+## Q420  
+Which environment is MOST likely to require shielded twisted pair (STP)?
+
+a) Residential home  
+b) Office with low interference  
+c) Factory floor with heavy machinery  
+d) Classroom  
+
+--- answer: c
+
+## Q421  
+Which type of fiber uses **LEDs** as the light source?
+
+a) Single-mode  
+b) Multimode  
+c) Plastic  
+d) Wire-based fiber  
+
+--- answer: b
+
+## Q422  
+Which type of fiber uses a **laser** as the light source?
+
+a) Multimode  
+b) Single-mode  
+c) Coax  
+d) Hybrid fiber  
+
+--- answer: b
+
+## Q423  
+Which unit measures electrical resistance?
+
+a) Volts  
+b) Amps  
+c) Ohms  
+d) Hertz  
+
+--- answer: c
+
+## Q424  
+Which unit measures electrical current?
+
+a) Volts  
+b) Amps  
+c) Ohms  
+d) Watts  
+
+--- answer: b
+
+## Q425  
+Which unit measures frequency?
+
+a) Watts  
+b) Ohms  
+c) Hertz  
+d) Volts  
+
+--- answer: c
+
+## Q426  
+Which type of transmission sends **one bit at a time**?
+
+a) Parallel  
+b) Serial  
+c) Duplex  
+d) Simplex  
+
+--- answer: b
+
+## Q427  
+Which transmission sends data in **multiple bits simultaneously**?
+
+a) Serial  
+b) Parallel  
+c) Half-duplex  
+d) Full-duplex  
+
+--- answer: b
+
+## Q428  
+Which transmission type allows communication in both directions but **not simultaneously**?
+
+a) Simplex  
+b) Full-duplex  
+c) Half-duplex  
+d) Serial  
+
+--- answer: c
+
+## Q429  
+Which transmission type allows simultaneous two-way communication?
+
+a) Simplex  
+b) Half-duplex  
+c) Full-duplex  
+d) Parallel  
+
+--- answer: c
+
+## Q430  
+Which OSI layer is responsible for bit timing and synchronization?
+
+a) Data Link  
+b) Network  
+c) Transport  
+d) Physical  
+
+--- answer: d
+
+## Q431  
+What does MTU stand for?
+
+a) Maximum Transfer Utility  
+b) Maximum Transmission Unit  
+c) Multi-Threading Utility  
+d) Median Transfer Unit  
+
+--- answer: b
+
+## Q432  
+What happens if a packet exceeds the MTU?
+
+a) It is discarded  
+b) It is fragmented (IPv4)  
+c) It is encrypted  
+d) It changes protocol  
+
+--- answer: b
+
+## Q433  
+Which layer detects physical errors such as voltage mismatches?
+
+a) Data Link  
+b) Network  
+c) Physical  
+d) Session  
+
+--- answer: c
+
+## Q434  
+What does attenuation cause?
+
+a) Increased signal strength  
+b) Weakening of signal over distance  
+c) Better data accuracy  
+d) Zero interference  
+
+--- answer: b
+
+## Q435  
+Which term describes the time difference between signal peaks?
+
+a) Frequency  
+b) Jitter  
+c) Attenuation  
+d) Latency  
+
+--- answer: a
+
+## Q436  
+Which type of connector is common in coaxial cable for older networks?
+
+a) BNC  
+b) RJ45  
+c) LC  
+d) SC  
+
+--- answer: a
+
+## Q437  
+Which device combines signals from multiple coaxial cables in early Ethernet networks?
+
+a) Router  
+b) Hub  
+c) Switch  
+d) Bridge  
+
+--- answer: b
+
+## Q438  
+Which of the following is true about wireless signals compared to wired signals?
+
+a) More resistant to interference  
+b) Less secure by default  
+c) Always faster  
+d) Always full-duplex  
+
+--- answer: b
+
+## Q439  
+Which cabling option provides the **highest bandwidth potential**?
+
+a) Cat6  
+b) Cat5e  
+c) Coaxial  
+d) Single-mode fiber  
+
+--- answer: d
+
+## Q440  
+Which term describes converting digital data into signals suitable for transmission?
+
+a) Encoding  
+b) Encryption  
+c) Fragmentation  
+d) NAT  
+
+--- answer: a
+
+## Q441  
+Which device is required to connect different physical media types (e.g., copper to fiber)?
+
+a) Access point  
+b) Media converter  
+c) Switch  
+d) Router  
+
+--- answer: b
+
+## Q442  
+Which condition causes wireless multipath interference?
+
+a) Two APs on same channel  
+b) VLAN mismatch  
+c) Signal bouncing off walls  
+d) Router CPU overload  
+
+--- answer: c
+
+## Q443  
+What is the physical medium for 100BASE-TX?
+
+a) Fiber  
+b) Copper twisted pair  
+c) Coaxial  
+d) Plastic fiber  
+
+--- answer: b
+
+## Q444  
+Which device operates solely at OSI Layer 1?
+
+a) Switch  
+b) Hub  
+c) Router  
+d) Firewall  
+
+--- answer: b
+
+## Q445  
+Which network topology offers the highest fault tolerance?
+
+a) Star  
+b) Ring  
+c) Bus  
+d) Mesh  
+
+--- answer: d
+
+## Q446  
+Which topology connects all devices with a central point?
+
+a) Bus  
+b) Mesh  
+c) Star  
+d) Ring  
+
+--- answer: c
+
+## Q447  
+What is the main disadvantage of a Bus topology?
+
+a) Requires the most cable  
+b) Failure of main cable disrupts whole network  
+c) Slow routing  
+d) Difficult to understand frame formats  
+
+--- answer: b
+
+## Q448  
+Which topology uses a token to control access?
+
+a) Ring  
+b) Bus  
+c) Mesh  
+d) Star  
+
+--- answer: a
+
+## Q449  
+Which topology allows the easiest addition of new devices?
+
+a) Bus  
+b) Ring  
+c) Star  
+d) Mesh  
+
+--- answer: c
+
+## Q450  
+Which tool displays all active TCP and UDP connections on a system?
+
+a) arp  
+b) ping  
+c) netstat  
+d) ipconfig  
+
+--- answer: c
+
+## Q451  
+Which command is used to display the IP configuration of a Windows machine?
+
+a) ifconfig  
+b) ipconfig  
+c) show ip route  
+d) traceroute  
+
+--- answer: b
+
+## Q452  
+Which command is used on Linux to display IP addresses and configurations?
+
+a) ipconfig  
+b) ip addr  
+c) nslookup  
+d) arp -a  
+
+--- answer: b
+
+## Q453  
+Which tool helps test DNS resolution?
+
+a) ping  
+b) nslookup / dig  
+c) traceroute  
+d) netstat  
+
+--- answer: b
+
+## Q454  
+Which command clears the DNS cache in Windows?
+
+a) ipconfig /flushdns  
+b) ipconfig /release  
+c) arp -d  
+d) netstat -f  
+
+--- answer: a
+
+## Q455  
+Which tool shows MAC address table entries on a switch?
+
+a) show arp  
+b) show mac address-table  
+c) show interfaces status  
+d) show route  
+
+--- answer: b
+
+## Q456  
+Which command displays the ARP table?
+
+a) netstat -r  
+b) arp -a  
+c) ping -t  
+d) route print  
+
+--- answer: b
+
+## Q457  
+What does a DHCP server assign to clients?
+
+a) Only a DNS server  
+b) Only a MAC address  
+c) IP address, subnet mask, gateway, DNS  
+d) HTTP port  
+
+--- answer: c
+
+## Q458  
+What happens if a DHCP lease expires and the client cannot reach the server?
+
+a) The client shuts down  
+b) The client uses APIPA  
+c) The client keeps its IP indefinitely  
+d) The client switches to another SSID  
+
+--- answer: b
+
+## Q459  
+Which DHCP message does a client send first?
+
+a) DHCPACK  
+b) DHCPOFFER  
+c) DHCPDISCOVER  
+d) DHCPREQUEST  
+
+--- answer: c
+
+## Q460  
+Which DHCP message finalizes the lease?
+
+a) DHCPACK  
+b) DHCPRELEASE  
+c) DHCPDISCOVER  
+d) DHCPNACK  
+
+--- answer: a
+
+## Q461  
+Which protocol is responsible for mapping **MAC addresses** to **IP addresses**?
+
+a) DHCP  
+b) ARP  
+c) DNS  
+d) ICMP  
+
+--- answer: b
+
+## Q462  
+Which protocol resolves domain names to IP addresses?
+
+a) DNS  
+b) DHCP  
+c) ARP  
+d) NTP  
+
+--- answer: a
+
+## Q463  
+Which type of DNS record maps an IP address to a hostname?
+
+a) MX  
+b) CNAME  
+c) PTR  
+d) TXT  
+
+--- answer: c
+
+## Q464  
+Which DNS record points one hostname to another?
+
+a) MX  
+b) CNAME  
+c) PTR  
+d) SOA  
+
+--- answer: b
+
+## Q465  
+Which DNS record identifies the mail server for a domain?
+
+a) A  
+b) MX  
+c) TXT  
+d) AAAA  
+
+--- answer: b
+
+## Q466  
+Which DNS record stores SPF or verification details?
+
+a) PTR  
+b) NS  
+c) TXT  
+d) SOA  
+
+--- answer: c
+
+## Q467  
+What does ICMP primarily handle?
+
+a) Port numbers  
+b) Email routing  
+c) Error and control messages  
+d) VLAN assignments  
+
+--- answer: c
+
+## Q468  
+Which tool uses ICMP echo requests and replies?
+
+a) traceroute  
+b) ping  
+c) nslookup  
+d) netcat  
+
+--- answer: b
+
+## Q469  
+Which ICMP message is used when a packet cannot reach its destination?
+
+a) Echo request  
+b) Echo reply  
+c) Destination unreachable  
+d) Time exceeded  
+
+--- answer: c
+
+## Q470  
+Which ICMP message is used when TTL reaches zero?
+
+a) Destination unreachable  
+b) Time exceeded  
+c) Echo reply  
+d) Echo request  
+
+--- answer: b
+
+## Q471  
+Which TCP flag is used to reset a connection?
+
+a) SYN  
+b) FIN  
+c) RST  
+d) PSH  
+
+--- answer: c
+
+## Q472  
+Which TCP flag forces immediate delivery of data?
+
+a) PSH  
+b) SYN  
+c) FIN  
+d) URG  
+
+--- answer: a
+
+## Q473  
+What is the purpose of the TCP **sequence number**?
+
+a) Identify the sender  
+b) Track the position of bytes in the stream  
+c) Indicate the IP version  
+d) Set VLAN identifiers  
+
+--- answer: b
+
+## Q474  
+Which protocol allows unreliable, low-latency communication—ideal for streaming?
+
+a) TCP  
+b) UDP  
+c) SSH  
+d) FTP  
+
+--- answer: b
+
+## Q475  
+Which protocol is commonly used for time synchronization?
+
+a) FTP  
+b) NTP  
+c) POP3  
+d) SMTP  
+
+--- answer: b
+
+## Q476  
+Which protocol securely transfers files using SSH?
+
+a) FTP  
+b) SFTP  
+c) TFTP  
+d) HTTP  
+
+--- answer: b
+
+## Q477  
+Which protocol allows file transfer **without** encryption?
+
+a) SFTP  
+b) FTPS  
+c) FTP  
+d) HTTPS  
+
+--- answer: c
+
+## Q478  
+Which protocol uses port 23 and is insecure?
+
+a) Telnet  
+b) SSH  
+c) SFTP  
+d) RDP  
+
+--- answer: a
+
+## Q479  
+Which protocol uses port 3389?
+
+a) SSH  
+b) RDP  
+c) FTP  
+d) IMAP  
+
+--- answer: b
+
+## Q480  
+What does SMTP handle?
+
+a) Sending email  
+b) Receiving email  
+c) Querying DNS  
+d) Transferring files  
+
+--- answer: a
+
+## Q481  
+What does IMAP allow users to do?
+
+a) Download messages and delete from server  
+b) Send email to other servers  
+c) Read email stored on the server  
+d) Trace network routes  
+
+--- answer: c
+
+## Q482  
+Which of the following is used to download email and typically removes it from the server?
+
+a) IMAP  
+b) SMTP  
+c) POP3  
+d) DNS  
+
+--- answer: c
+
+## Q483  
+Which application layer protocol is used for transferring web pages?
+
+a) FTP  
+b) HTTP  
+c) DNS  
+d) DHCP  
+
+--- answer: b
+
+## Q484  
+Which port does HTTP use?
+
+a) 22  
+b) 80  
+c) 443  
+d) 53  
+
+--- answer: b
+
+## Q485  
+Which port does HTTPS use?
+
+a) 161  
+b) 53  
+c) 23  
+d) 443  
+
+--- answer: d
+
+## Q486  
+Which command displays the routing table?
+
+a) netstat -r  
+b) ping -a  
+c) ipconfig /flushdns  
+d) netstat -p  
+
+--- answer: a
+
+## Q487  
+Which protocol uses hops to determine route validity?
+
+a) RIP  
+b) OSPF  
+c) BGP  
+d) SNMP  
+
+--- answer: a
+
+## Q488  
+Which protocol uses areas to optimize routing?
+
+a) RIP  
+b) OSPF  
+c) BGP  
+d) DHCP  
+
+--- answer: b
+
+## Q489  
+Which protocol uses path-vector information?
+
+a) RIP  
+b) OSPF  
+c) BGP  
+d) EIGRP  
+
+--- answer: c
+
+## Q490  
+Which routing table entry matches **all possible IP addresses**?
+
+a) 127.0.0.1/8  
+b) 10.0.0.0/8  
+c) 0.0.0.0/0  
+d) 255.255.255.255/32  
+
+--- answer: c
+
+## Q491  
+Which metric does OSPF use for cost?
+
+a) Delay  
+b) Bandwidth  
+c) Hop count  
+d) MTU  
+
+--- answer: b
+
+## Q492  
+Which routing protocol uses the DUAL algorithm?
+
+a) RIP  
+b) EIGRP  
+c) OSPF  
+d) BGP  
+
+--- answer: b
+
+## Q493  
+Which command tests continuous connectivity until stopped?
+
+a) ping -t  
+b) ping -n 1  
+c) traceroute  
+d) arp -a  
+
+--- answer: a
+
+## Q494  
+Which command releases an IP address in Windows?
+
+a) ipconfig /flushdns  
+b) ipconfig /release  
+c) ipconfig /renew  
+d) netstat -r  
+
+--- answer: b
+
+## Q495  
+Which command requests a new IP address from DHCP in Windows?
+
+a) ipconfig /release  
+b) ipconfig /renew  
+c) netstat -a  
+d) arp -d  
+
+--- answer: b
+
+## Q496  
+Which command displays detailed IP configuration on Linux?
+
+a) ifconfig  
+b) ip addr show  
+c) nslookup  
+d) dhclient  
+
+--- answer: b
+
+## Q497  
+Which tool scans open ports on target systems?
+
+a) ping  
+b) Nmap  
+c) netstat  
+d) ipconfig  
+
+--- answer: b
+
+## Q498  
+Which tool captures and analyzes network packets?
+
+a) dig  
+b) Wireshark  
+c) traceroute  
+d) FTP  
+
+--- answer: b
+
+## Q499  
+Which layer does a basic packet-filtering firewall operate at?
+
+a) Layer 2  
+b) Layer 3  
+c) Layer 7  
+d) Layer 1  
+
+--- answer: b
